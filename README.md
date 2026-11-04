@@ -21,7 +21,7 @@ To install:
 
 ## Windows (beta)
 
-**[Download Wolf AI for Windows](https://github.com/cfranyota/wolf-ai-releases/releases/tag/v1.0.5-windows)**: `Wolf-AI-Setup-X.Y.Z-x64.exe`, for Windows 10 and 11.
+**[Download Wolf AI for Windows](https://github.com/cfranyota/wolf-ai-releases/releases/tag/v1.0.6-windows)**: `Wolf-AI-Setup-X.Y.Z-x64.exe`, for Windows 10 and 11.
 
 To install:
 
